@@ -1,0 +1,5 @@
+
+> react-example@0.0.0 lint
+> tsc --noEmit
+
+src/components/Profile.tsx(7,116): error TS2339: Property 'user' does not exist on type 'AppContextType'.
